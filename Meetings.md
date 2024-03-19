@@ -1,5 +1,13 @@
-# 26.2.2024 
+#  1.3.2024 
+* úkoly do příště:  
+  * Konkretizace hry cca 14 dní  
+  * GIThub lze? (AY zjistí) 
+  * Jak si nastavit velikost projektu? (probereme s Cyrilem na callu někdy příště) 
+  * Jak dlouho chceme hru podporovat? (lze probrat s Cy) 
+  * Grafika? 
+    * Pokud se vyuzije AI, je nutné ověřit, zda lze pouzit v diplmce (akademické práci) a citovat správně a vlozit do diplomky prompty 
 
+# 26.2.2024 
 * Jazyk psaní práce 
   *   angličtina
 * Pro jakou věkovou cílovku dětí by to bylo 
