@@ -1,3 +1,5 @@
+# 19.3.2024
+
 #  1.3.2024 
 * úkoly do příště:  
   * Konkretizace hry cca 14 dní  
