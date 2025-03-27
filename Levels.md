@@ -5,9 +5,24 @@ Cieľom hry je ukázať základné hradlá a vytvoriť niekoľko levelov, ktoré
 ## Binárna sústava
 
 # PC komponenty
+## About
+### Minihry
+### Vizualizacia hrami
+![image](https://github.com/user-attachments/assets/9428ef5c-cdb4-4de6-a56e-645c63335bf5)
+
+| Komponenta    | Reprezentácia v hre |
+| --------      | -------             |
+| CPU           | Pohyb               |
+| RAM           | Skóre a životy      |
+| Pamäť         | Save hry            |
+| GPU           | Farby a krajší vizuál |
+| Zvuková karta | Zvuky               |
+| Sieťová karta | "Multiplayer"       |
+
 ## CPU
 ### Minihra
 ### Vizualizácia hrou
+![image](https://github.com/user-attachments/assets/5cffe767-4274-4bd2-86d8-cc072fdca56c)
 ## RAM
 ### Minihra
 ### Vizualizácia hrou
