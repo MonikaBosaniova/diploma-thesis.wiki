@@ -53,15 +53,37 @@ Cieľom hry je ukázať základné hradlá a vytvoriť niekoľko levelov, ktoré
     - ďaleko + dané veci treba hľadať
   - večer treba mať všetko upratané z kuchynskej linky, inak sa to  stratí
   - 2. RAM ako pomocný papier na písomke
+  - 3. učenie sa na test
+- analógie vôbec netreba
 - cache - vynechat
+
+- **ČO DETI MAJÚ VEDIEŤ:**
+  - travale ulozisko:
+    - vacsie
+    - vynechat cisla
+  - plna ramka
+  - chces aby CPU a RAM ladili a boli vyvazene
+  - nepotrebuju to najlepsie a najvacsie
+  - na PC hry mame iny vykon ako na pozeranie YT videi
 ### Minihra
 ### Vizualizácia hrou
 ## GPU
+### karty celkovo
+- súčasť motherboardu
+- schoposti
+- puzzliky
+- "existuju a na toto su..."
+### Myšlienky
+- môže mať vlastny procesor
 ### Minihra
 ### Vizualizácia hrou
 ## Zvuková karta
+### Myšlienky
+- prehráva a nahráva zvuk
 ### Minihra
 ### Vizualizácia hrou
 ## Sieťová karta
+### Myšlienky
+- ethernet k internetu
 ### Minihra
 ### Vizualizácia hrou
