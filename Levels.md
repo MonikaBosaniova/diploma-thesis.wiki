@@ -20,6 +20,15 @@ Cieľom hry je ukázať základné hradlá a vytvoriť niekoľko levelov, ktoré
 | Sieťová karta | "Multiplayer"       |
 
 ## CPU
+### Myšlienky
+- nie je mozog
+  - vykonáva príkazy a všetko, čo sa deje
+  - **nemá vlastnú vôľu** (dané programami)
+  - "loutkář" - ťahá jednotlive procesy ako nitky
+    - počet rúk = počet jadier
+- **ČO SA DETI UČIA:**
+  - jadrá
+  - frekvencia - počet operácií za sekundu
 ### Minihra
 ### Vizualizácia hrou
 ![image](https://github.com/user-attachments/assets/5cffe767-4274-4bd2-86d8-cc072fdca56c)
