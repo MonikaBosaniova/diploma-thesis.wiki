@@ -26,6 +26,8 @@ Cieľom hry je ukázať základné hradlá a vytvoriť niekoľko levelov, ktoré
   - **nemá vlastnú vôľu** (dané programami)
   - "loutkář" - ťahá jednotlive procesy ako nitky
     - počet rúk = počet jadier
+- paralelizacia CPU (niečo ako piano hry)
+
 - **ČO SA DETI UČIA:**
   - jadrá
   - frekvencia - počet operácií za sekundu
@@ -36,6 +38,22 @@ Cieľom hry je ukázať základné hradlá a vytvoriť niekoľko levelov, ktoré
 ### Minihra
 ### Vizualizácia hrou
 ## Pamäť
+### Myšlienky
+- rozdelenie:
+  - pevná (nezabuda)
+  - pracovná (s CPU, zabúda)
+- Analógia:
+  - 1. kuchyňa
+  - kuchyňská linka
+    - obmedzený priestor
+    - pracovná
+    - musí byť čistá
+  - špajza
+    - čo nepotrebuješ odkladáš sem
+    - ďaleko + dané veci treba hľadať
+  - večer treba mať všetko upratané z kuchynskej linky, inak sa to  stratí
+  - 2. RAM ako pomocný papier na písomke
+- cache - vynechat
 ### Minihra
 ### Vizualizácia hrou
 ## GPU
